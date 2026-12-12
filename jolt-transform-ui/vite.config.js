@@ -18,7 +18,8 @@ export default defineConfig({
             targets: [
                 {
                     src: 'src/json/**',
-                    dest: ''
+                    dest: '',
+                    rename: {stripBase: true}
                 },
                 {
                     src: 'public/images/**',
